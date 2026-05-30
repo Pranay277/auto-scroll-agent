@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Auto Scroll Agent</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="panel">
+      <header class="header">
+        <div>
+          <h1>Auto Scroll Agent</h1>
+          <p id="statusText">Ready</p>
+        </div>
+      </header>
+
+      <section class="speed-group" aria-labelledby="speedLabel">
+        <label id="speedLabel">Speed</label>
+        <select id="speedSelect">
+          <option value="slow">Slow</option>
+          <option value="medium" selected>Medium</option>
+          <option value="fast">Fast</option>
+        </select>
+      </section>
+
+      <section class="actions">
+        <button id="startButton" type="button">Start</button>
+        <button id="stopButton" type="button" class="secondary">Stop</button>
+      </section>
+
+      <pre id="debugLog" aria-live="polite"></pre>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
